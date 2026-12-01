@@ -1,8 +1,4 @@
-"""OTMaster Streamlit web interface (ENMF 514 teaching example).
 
-Based on the supplied Overtime_Scheduling_App.py. The mathematical model
-is imported from Overtime_Scheduling_Core.py: both programs use one solver.
-"""
 
 from io import BytesIO
 import pandas as pd
