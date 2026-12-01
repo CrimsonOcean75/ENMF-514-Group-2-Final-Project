@@ -26,7 +26,7 @@ DEFAULTS = {
     "Minimum Productivity": 5,
 }
 
-DATA_PATH = Path(__file__).resolve().parent / "data" / "Products.xlsx"
+DATA_PATH = Path(__file__).resolve().parent /  "Products.xlsx"
 
 #function that validates the inported excel file
 def validate_product_data(frame):
