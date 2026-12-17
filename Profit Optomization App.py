@@ -44,7 +44,7 @@ except (ValueError, OSError, ImportError) as exc:
 st.subheader("Product data preview")
 st.dataframe(data, hide_index=True, use_container_width=True)
 
-# These FIVE controls match the FIVE console prompts in the base Python file.
+# These are the console prompts in the base Python file.
 with st.form("overtime_parameters"):
     st.subheader("Optimization settings")
     col1, col2,col3 = st.columns(3)

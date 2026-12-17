@@ -168,7 +168,7 @@ def solve_overtime(frame,  Weekly_Hours_Max, Weekly_Hours_Min,
 
 
 def prompt_value(label, default, value_type):
-    """Use Enter to accept defaults; supports repeatable classroom tests."""
+    #Use Enter to accept defaults; supports repeatable tests
     raw = input(f"{label} [{default}]: ").strip()
     return value_type(raw) if raw else default
 
